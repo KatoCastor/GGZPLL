@@ -1,0 +1,3 @@
+1 | 74709811 | Castor Copiando en JAVA | 09/05/1999 | 998906031 | MASAMS-AS | M | 3000 | COCINERO | 15 | M
+5 | 45458448 | Olivas Pamela | 07/06/2003 | 989822458 | askdasdas | F | 5000 | LIMPIEZA | 5 | T
+5 | 86465655 | Marmota Desaprendiendo Java | 02/12/2006 | 988988889 | MAMSasmasd | F | 85000 | LIMPIEZA | 40 | N
